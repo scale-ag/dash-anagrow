@@ -94,4 +94,7 @@ IA_WORKER_URL = ""
 # Campanhas cujo nome contém alguma destas PALAVRAS inteiras (sem diferenciar
 # maiúsculas/acentos) ficam fora da dashboard: gasto, vendas, relatórios.
 # Ex.: ["live"] ignora "Live Anagrow 24-11-26", mas não "Delivery".
-EXCLUDE_CAMPAIGN_WORDS: list[str] = ["live"]  # campanhas de Live não fazem parte do funil
+# Anagrow (pedido do gestor em 02/12/2026): Lives e campanhas que não são de venda
+# (Visualização de vídeos, Engajamento, Funil quiz, Remkt).
+EXCLUDE_CAMPAIGN_WORDS: list[str] = ["live", "visualizacao de videos", "engajamento",
+                                     "funil quiz", "remkt"]
