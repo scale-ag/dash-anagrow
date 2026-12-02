@@ -87,3 +87,11 @@ REPORT_BAND_HIGH = 1.30
 # Preencher depois de publicar o Worker (checklist do CLAUDE.md).
 # Worker "dash-anagrow-ia-insights" ainda não publicado (faltam os secrets).
 IA_WORKER_URL = ""
+
+# ==========================================================================
+# 6) CAMPANHAS IGNORADAS
+# ==========================================================================
+# Campanhas cujo nome contém alguma destas PALAVRAS inteiras (sem diferenciar
+# maiúsculas/acentos) ficam fora da dashboard: gasto, vendas, relatórios.
+# Ex.: ["live"] ignora "Live Anagrow 24-11-26", mas não "Delivery".
+EXCLUDE_CAMPAIGN_WORDS: list[str] = ["live"]  # campanhas de Live não fazem parte do funil

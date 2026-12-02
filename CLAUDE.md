@@ -3,7 +3,9 @@
 > Este arquivo é lido automaticamente pelo Claude Code ao abrir o repositório.
 > Configurado para o cliente **Dr. João Gabriel** (funil "Anagrow", e-commerce).
 > **Sem sigla de funil:** os nomes de campanha não seguem `SIGLA | ...`; por decisão
-> do gestor, **todas as campanhas da conta** pertencem ao funil (sem filtro).
+> do gestor, **todas as campanhas da conta** pertencem ao funil, **exceto as de
+> Live** (nome com a palavra "Live" → ignoradas via `EXCLUDE_CAMPAIGN_WORDS` em
+> `build/config.py`, pedido do gestor em 02/12/2026).
 > **Modo só gerenciador** (`GID_SALES = ""`): não há planilha de Compradores nem
 > cruzamento — Vendas/Faturamento vêm das colunas do próprio Meta Ads.
 > A engine (`build/template.html`, `build/build.py`, `build/app.js`, CSS,
@@ -116,6 +118,10 @@ Verificado em 17/11/2026:
   plataforma de pagamento). O build gera 1 registro de venda por compra da linha,
   com a receita da linha dividida igualmente; receita sem compra entra só no
   Faturamento.
+- Em 02/12/2026 a base passou a incluir anúncios excluídos (antes faltavam, ex.:
+  conjunto "Dr joao offer | IG Anagrow | 09/11/26") e também ~51 campanhas de **Live**
+  (`Live Anagrow 24-11-26`, `Live Dr João 30-11-26 - 03`…), que ficam fora da dash por
+  `EXCLUDE_CAMPAIGN_WORDS = ["live"]` (palavra inteira, sem caixa/acento).
 - Sem coluna de permalink do criativo (Top/Piores anúncios ficam sem link).
 - 24 nomes de campanha distintos, sem sigla comum (ex.: `CPA Cap | Scale`,
   `Vendas | WhatsApp`, `vendas | BidCap | IG Anagrow`) — todas contam.

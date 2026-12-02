@@ -83,6 +83,8 @@ ROAS_TARGET = cfg.ROAS_TARGET
 REPORT_BAND_LOW = cfg.REPORT_BAND_LOW
 REPORT_BAND_HIGH = cfg.REPORT_BAND_HIGH
 IA_WORKER_URL = cfg.IA_WORKER_URL
+# Campanhas ignoradas por palavra inteira no nome (config opcional).
+EXCLUDE_CAMPAIGN_WORDS = [w for w in (getattr(cfg, "EXCLUDE_CAMPAIGN_WORDS", None) or []) if w]
 # Qual coluna UTM da planilha de Compradores carrega o Ad Name do Meta.
 # Varia por cliente conforme o parametrizador de URL usado no anuncio:
 # uns mandam o nome do anuncio em utm_content, outros em utm_term (e ai o
@@ -181,6 +183,14 @@ def is_paid(status: str) -> bool:
     return any(k in sn for k in ("pag", "aprov", "paid", "conclu", "complet", "ativ"))
 
 
+def is_excluded_campaign(camp: str) -> bool:
+    """True se o nome da campanha contém uma palavra de EXCLUDE_CAMPAIGN_WORDS
+    (palavra inteira, sem diferenciar maiúsculas/acentos)."""
+    n = norm(camp)
+    return any(re.search(r"(?<![a-z0-9])" + re.escape(norm(w)) + r"(?![a-z0-9])", n)
+               for w in EXCLUDE_CAMPAIGN_WORDS)
+
+
 def is_main_product(prod: str) -> bool:
     return norm(prod).startswith(MAIN_PRODUCT_PREFIX)
 
@@ -276,6 +286,8 @@ def process(meta_rows, sales_rows):
         if is_test_row(" ".join(str(c) for c in row)):
             continue
         camp = cell(row, midx["campaign"]) or "(sem campanha)"
+        if is_excluded_campaign(camp):
+            continue
         adset = cell(row, midx["adset"]) or "(sem conjunto)"
         ad = cell(row, midx["ad"]) or "(sem anúncio)"
         key = (norm(camp), norm(ad))
@@ -350,6 +362,8 @@ def process(meta_rows, sales_rows):
         # casa com nada do Meta; conferir antes de mudar.
         ad = cell(row, sidx[AD_UTM_COLUMN]) or "(sem anúncio)"
         sale_camp = cell(row, sidx["utm_campaign"]) or "(sem campanha)"
+        if is_excluded_campaign(sale_camp):
+            continue
         main = is_main_product(prod)
         # Match com o Meta = campanha + anúncio juntos (o mesmo Ad Name se repete
         # entre campanhas; casar só pelo anúncio atribui a venda à campanha errada).
