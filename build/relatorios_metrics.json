@@ -1,154 +1,154 @@
 {
-  "gerado_em": "06/12/2026 07:55",
-  "hoje": "2026-12-06",
+  "gerado_em": "07/12/2026 09:10",
+  "hoje": "2026-12-07",
   "periodo_dados": {
     "de": "2026-09-01",
-    "ate": "2026-12-06"
+    "ate": "2026-12-07"
   },
   "metas": {
     "cac": 95.0,
     "roas": 2.5
   },
-  "ticket_medio_geral": 279.88,
+  "ticket_medio_geral": 279.37,
   "periodos": {
     "hoje": {
-      "de": "2026-12-06",
-      "ate": "2026-12-06",
+      "de": "2026-12-07",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 1742.77,
-        "impr": 22529.0,
-        "cliques": 520.0,
-        "pv": 461.0,
-        "ck": 75.0,
-        "vendas": 6,
-        "fat": 934.82,
-        "cpm": 77.36,
-        "ctr": 0.0231,
-        "cpc": 3.35,
-        "cpv": 3.78,
-        "cr": 0.8865,
-        "cpic": 23.24,
-        "vischk": 0.1627,
-        "convchk": 0.08,
-        "convlp": 0.013,
-        "cac": 290.46,
-        "roas": 0.54,
-        "ticket": 155.8
+        "gasto": 2537.61,
+        "impr": 47122.0,
+        "cliques": 883.0,
+        "pv": 771.0,
+        "ck": 71.0,
+        "vendas": 12,
+        "fat": 2280.8,
+        "cpm": 53.85,
+        "ctr": 0.0187,
+        "cpc": 2.87,
+        "cpv": 3.29,
+        "cr": 0.8732,
+        "cpic": 35.74,
+        "vischk": 0.0921,
+        "convchk": 0.169,
+        "convlp": 0.0156,
+        "cac": 211.47,
+        "roas": 0.9,
+        "ticket": 190.07
       },
       "ads": {
-        "gasto": 1742.77,
-        "impr": 22529.0,
-        "cliques": 520.0,
-        "pv": 461.0,
-        "ck": 75.0,
-        "vendas": 6,
-        "fat": 934.82,
-        "cpm": 77.36,
-        "ctr": 0.0231,
-        "cpc": 3.35,
-        "cpv": 3.78,
-        "cr": 0.8865,
-        "cpic": 23.24,
-        "vischk": 0.1627,
-        "convchk": 0.08,
-        "convlp": 0.013,
-        "cac": 290.46,
-        "roas": 0.54,
-        "ticket": 155.8
+        "gasto": 2537.61,
+        "impr": 47122.0,
+        "cliques": 883.0,
+        "pv": 771.0,
+        "ck": 71.0,
+        "vendas": 12,
+        "fat": 2280.8,
+        "cpm": 53.85,
+        "ctr": 0.0187,
+        "cpc": 2.87,
+        "cpv": 3.29,
+        "cr": 0.8732,
+        "cpic": 35.74,
+        "vischk": 0.0921,
+        "convchk": 0.169,
+        "convlp": 0.0156,
+        "cac": 211.47,
+        "roas": 0.9,
+        "ticket": 190.07
       },
       "campanhas": [
         {
           "nome": "CPA Cap | Scale",
-          "gasto": 1742.77,
-          "impr": 22529.0,
-          "cliques": 520.0,
-          "pv": 461.0,
-          "ck": 75.0,
-          "vendas": 6,
-          "fat": 934.82,
-          "cpm": 77.36,
-          "ctr": 0.0231,
-          "cpc": 3.35,
-          "cpv": 3.78,
-          "cr": 0.8865,
-          "cpic": 23.24,
-          "vischk": 0.1627,
-          "convchk": 0.08,
-          "convlp": 0.013,
-          "cac": 290.46,
-          "roas": 0.54,
-          "ticket": 155.8
+          "gasto": 2537.61,
+          "impr": 47122.0,
+          "cliques": 883.0,
+          "pv": 771.0,
+          "ck": 71.0,
+          "vendas": 12,
+          "fat": 2280.8,
+          "cpm": 53.85,
+          "ctr": 0.0187,
+          "cpc": 2.87,
+          "cpv": 3.29,
+          "cr": 0.8732,
+          "cpic": 35.74,
+          "vischk": 0.0921,
+          "convchk": 0.169,
+          "convlp": 0.0156,
+          "cac": 211.47,
+          "roas": 0.9,
+          "ticket": 190.07
         }
       ],
       "top_anuncios": [
         {
+          "nome": "TVJ1313",
+          "gasto": 40.08,
+          "vendas": 1,
+          "cac": 40.08,
+          "roas": 5.33
+        },
+        {
+          "nome": "STA0078_Prancheta 3",
+          "gasto": 79.77,
+          "vendas": 1,
+          "cac": 79.77,
+          "roas": 4.03
+        },
+        {
+          "nome": "TVJ1382 | tonico",
+          "gasto": 47.78,
+          "vendas": 1,
+          "cac": 47.78,
+          "roas": 2.98
+        },
+        {
+          "nome": "TVJ1246 | OSA",
+          "gasto": 55.03,
+          "vendas": 1,
+          "cac": 55.03,
+          "roas": 2.1
+        },
+        {
           "nome": "TVJ1310 | tonico — Cópia",
-          "gasto": 56.17,
+          "gasto": 170.61,
           "vendas": 1,
-          "cac": 56.17,
-          "roas": 3.45
-        },
-        {
-          "nome": "TVJ1288 | tonico — Cópia — Cópia",
-          "gasto": 59.68,
-          "vendas": 1,
-          "cac": 59.68,
-          "roas": 2.44
-        },
-        {
-          "nome": "TVJ1367 | tonico",
-          "gasto": 203.78,
-          "vendas": 2,
-          "cac": 101.89,
-          "roas": 1.65
-        },
-        {
-          "nome": "TVJ0424 | New Lash — Cópia — Cópia",
-          "gasto": 115.74,
-          "vendas": 1,
-          "cac": 115.74,
-          "roas": 1.08
-        },
-        {
-          "nome": "TVJ1311",
-          "gasto": 542.44,
-          "vendas": 1,
-          "cac": 542.44,
-          "roas": 0.25
+          "cac": 170.61,
+          "roas": 1.68
         }
       ],
       "piores_anuncios": [
         {
-          "nome": "TVJ1137 | OSA",
-          "gasto": 5.42,
+          "nome": "TVA1231",
+          "gasto": 9.61,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1244 | Ferritin12",
-          "gasto": 0.5,
+          "nome": "STA0087_Prancheta 2",
+          "gasto": 5.21,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1247 | Ferrosa",
-          "gasto": 1.41,
+          "nome": "STA0086_Prancheta 1",
+          "gasto": 2.52,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1221 | ferrosa",
-          "gasto": 5.31,
+          "nome": "STA0085_Prancheta 8",
+          "gasto": 7.74,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1253 | Ferrosa",
-          "gasto": 0.73,
+          "nome": "STA0081_Prancheta 1",
+          "gasto": 8.9,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -156,143 +156,143 @@
       ]
     },
     "ontem": {
-      "de": "2026-12-05",
-      "ate": "2026-12-05",
+      "de": "2026-12-06",
+      "ate": "2026-12-06",
       "total": {
-        "gasto": 15551.9,
-        "impr": 232128.0,
-        "cliques": 4289.0,
-        "pv": 4015.0,
-        "ck": 754.0,
-        "vendas": 132,
-        "fat": 29942.63,
-        "cpm": 67.0,
-        "ctr": 0.0185,
-        "cpc": 3.63,
-        "cpv": 3.87,
-        "cr": 0.9361,
-        "cpic": 20.63,
-        "vischk": 0.1878,
-        "convchk": 0.1751,
-        "convlp": 0.0329,
-        "cac": 117.82,
-        "roas": 1.93,
-        "ticket": 226.84
+        "gasto": 12982.43,
+        "impr": 192978.0,
+        "cliques": 4315.0,
+        "pv": 4064.0,
+        "ck": 756.0,
+        "vendas": 107,
+        "fat": 26038.95,
+        "cpm": 67.27,
+        "ctr": 0.0224,
+        "cpc": 3.01,
+        "cpv": 3.19,
+        "cr": 0.9418,
+        "cpic": 17.17,
+        "vischk": 0.186,
+        "convchk": 0.1415,
+        "convlp": 0.0263,
+        "cac": 121.33,
+        "roas": 2.01,
+        "ticket": 243.35
       },
       "ads": {
-        "gasto": 15551.9,
-        "impr": 232128.0,
-        "cliques": 4289.0,
-        "pv": 4015.0,
-        "ck": 754.0,
-        "vendas": 132,
-        "fat": 29942.63,
-        "cpm": 67.0,
-        "ctr": 0.0185,
-        "cpc": 3.63,
-        "cpv": 3.87,
-        "cr": 0.9361,
-        "cpic": 20.63,
-        "vischk": 0.1878,
-        "convchk": 0.1751,
-        "convlp": 0.0329,
-        "cac": 117.82,
-        "roas": 1.93,
-        "ticket": 226.84
+        "gasto": 12982.43,
+        "impr": 192978.0,
+        "cliques": 4315.0,
+        "pv": 4064.0,
+        "ck": 756.0,
+        "vendas": 107,
+        "fat": 26038.95,
+        "cpm": 67.27,
+        "ctr": 0.0224,
+        "cpc": 3.01,
+        "cpv": 3.19,
+        "cr": 0.9418,
+        "cpic": 17.17,
+        "vischk": 0.186,
+        "convchk": 0.1415,
+        "convlp": 0.0263,
+        "cac": 121.33,
+        "roas": 2.01,
+        "ticket": 243.35
       },
       "campanhas": [
         {
           "nome": "CPA Cap | Scale",
-          "gasto": 15551.9,
-          "impr": 232128.0,
-          "cliques": 4289.0,
-          "pv": 4015.0,
-          "ck": 754.0,
-          "vendas": 132,
-          "fat": 29942.63,
-          "cpm": 67.0,
-          "ctr": 0.0185,
-          "cpc": 3.63,
-          "cpv": 3.87,
-          "cr": 0.9361,
-          "cpic": 20.63,
-          "vischk": 0.1878,
-          "convchk": 0.1751,
-          "convlp": 0.0329,
-          "cac": 117.82,
-          "roas": 1.93,
-          "ticket": 226.84
+          "gasto": 12982.43,
+          "impr": 192978.0,
+          "cliques": 4315.0,
+          "pv": 4064.0,
+          "ck": 756.0,
+          "vendas": 107,
+          "fat": 26038.95,
+          "cpm": 67.27,
+          "ctr": 0.0224,
+          "cpc": 3.01,
+          "cpv": 3.19,
+          "cr": 0.9418,
+          "cpic": 17.17,
+          "vischk": 0.186,
+          "convchk": 0.1415,
+          "convlp": 0.0263,
+          "cac": 121.33,
+          "roas": 2.01,
+          "ticket": 243.35
         }
       ],
       "top_anuncios": [
         {
-          "nome": "TVJ1365 | tonico",
-          "gasto": 3.03,
+          "nome": "TVA0875 | Ferritin12",
+          "gasto": 3.22,
           "vendas": 1,
-          "cac": 3.03,
-          "roas": 107.08
+          "cac": 3.22,
+          "roas": 58.83
         },
         {
-          "nome": "TVJ0833 | OSA — Cópia",
-          "gasto": 5.35,
+          "nome": "TVA1078",
+          "gasto": 12.69,
           "vendas": 1,
-          "cac": 5.35,
-          "roas": 81.25
+          "cac": 12.69,
+          "roas": 34.34
         },
         {
-          "nome": "TVJ1313",
-          "gasto": 5.83,
+          "nome": "TVA1056 | Ferrosa",
+          "gasto": 7.33,
           "vendas": 1,
-          "cac": 5.83,
-          "roas": 54.39
+          "cac": 7.33,
+          "roas": 30.67
         },
         {
-          "nome": "TVA0910 | tonico — Cópia",
-          "gasto": 3.16,
-          "vendas": 1,
-          "cac": 3.16,
-          "roas": 48.3
+          "nome": "TVA1229",
+          "gasto": 62.34,
+          "vendas": 2,
+          "cac": 31.17,
+          "roas": 19.3
         },
         {
-          "nome": "TVA0888 | GlowOil — Cópia",
-          "gasto": 2.06,
+          "nome": "TVA1231",
+          "gasto": 54.93,
           "vendas": 1,
-          "cac": 2.06,
-          "roas": 31.32
+          "cac": 54.93,
+          "roas": 17.23
         }
       ],
       "piores_anuncios": [
         {
-          "nome": "TVA0939 | ferritin — Cópia",
-          "gasto": 12.62,
+          "nome": "STA0121 | ferrosa",
+          "gasto": 27.94,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ1354 | B12",
+          "nome": "TVA1211 | ferritin — Cópia",
+          "gasto": 11.94,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA1184 | b12 — Cópia",
+          "gasto": 0.07,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA1256 | OSA — Cópia",
           "gasto": 0.03,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ1357 | Ferrosa",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVA1210 | Ferritin",
-          "gasto": 0.14,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0059 | OSA",
-          "gasto": 0.02,
+          "nome": "TVA1299 | tonico — Cópia",
+          "gasto": 0.56,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -300,143 +300,143 @@
       ]
     },
     "3d": {
-      "de": "2026-12-04",
-      "ate": "2026-12-06",
+      "de": "2026-12-05",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 30456.89,
-        "impr": 474820.0,
-        "cliques": 8320.0,
-        "pv": 7698.0,
-        "ck": 1422.0,
-        "vendas": 265,
-        "fat": 61531.95,
-        "cpm": 64.14,
-        "ctr": 0.0175,
-        "cpc": 3.66,
-        "cpv": 3.96,
-        "cr": 0.9252,
-        "cpic": 21.42,
-        "vischk": 0.1847,
-        "convchk": 0.1864,
-        "convlp": 0.0344,
-        "cac": 114.93,
-        "roas": 2.02,
-        "ticket": 232.2
+        "gasto": 31101.37,
+        "impr": 472561.0,
+        "cliques": 9491.0,
+        "pv": 8850.0,
+        "ck": 1581.0,
+        "vendas": 251,
+        "fat": 58262.38,
+        "cpm": 65.81,
+        "ctr": 0.0201,
+        "cpc": 3.28,
+        "cpv": 3.51,
+        "cr": 0.9325,
+        "cpic": 19.67,
+        "vischk": 0.1786,
+        "convchk": 0.1588,
+        "convlp": 0.0284,
+        "cac": 123.91,
+        "roas": 1.87,
+        "ticket": 232.12
       },
       "ads": {
-        "gasto": 30456.89,
-        "impr": 474820.0,
-        "cliques": 8320.0,
-        "pv": 7698.0,
-        "ck": 1422.0,
-        "vendas": 265,
-        "fat": 61531.95,
-        "cpm": 64.14,
-        "ctr": 0.0175,
-        "cpc": 3.66,
-        "cpv": 3.96,
-        "cr": 0.9252,
-        "cpic": 21.42,
-        "vischk": 0.1847,
-        "convchk": 0.1864,
-        "convlp": 0.0344,
-        "cac": 114.93,
-        "roas": 2.02,
-        "ticket": 232.2
+        "gasto": 31101.37,
+        "impr": 472561.0,
+        "cliques": 9491.0,
+        "pv": 8850.0,
+        "ck": 1581.0,
+        "vendas": 251,
+        "fat": 58262.38,
+        "cpm": 65.81,
+        "ctr": 0.0201,
+        "cpc": 3.28,
+        "cpv": 3.51,
+        "cr": 0.9325,
+        "cpic": 19.67,
+        "vischk": 0.1786,
+        "convchk": 0.1588,
+        "convlp": 0.0284,
+        "cac": 123.91,
+        "roas": 1.87,
+        "ticket": 232.12
       },
       "campanhas": [
         {
           "nome": "CPA Cap | Scale",
-          "gasto": 30456.89,
-          "impr": 474820.0,
-          "cliques": 8320.0,
-          "pv": 7698.0,
-          "ck": 1422.0,
-          "vendas": 265,
-          "fat": 61531.95,
-          "cpm": 64.14,
-          "ctr": 0.0175,
-          "cpc": 3.66,
-          "cpv": 3.96,
-          "cr": 0.9252,
-          "cpic": 21.42,
-          "vischk": 0.1847,
-          "convchk": 0.1864,
-          "convlp": 0.0344,
-          "cac": 114.93,
-          "roas": 2.02,
-          "ticket": 232.2
+          "gasto": 31101.37,
+          "impr": 472561.0,
+          "cliques": 9491.0,
+          "pv": 8850.0,
+          "ck": 1581.0,
+          "vendas": 251,
+          "fat": 58262.38,
+          "cpm": 65.81,
+          "ctr": 0.0201,
+          "cpc": 3.28,
+          "cpv": 3.51,
+          "cr": 0.9325,
+          "cpic": 19.67,
+          "vischk": 0.1786,
+          "convchk": 0.1588,
+          "convlp": 0.0284,
+          "cac": 123.91,
+          "roas": 1.87,
+          "ticket": 232.12
         }
       ],
       "top_anuncios": [
         {
-          "nome": "TVJ1365 | tonico",
-          "gasto": 3.35,
+          "nome": "TVA1311 | bordofriday",
+          "gasto": 0.89,
           "vendas": 1,
-          "cac": 3.35,
-          "roas": 96.88
-        },
-        {
-          "nome": "TVA1103 | ferrosa — Cópia",
-          "gasto": 3.98,
-          "vendas": 1,
-          "cac": 3.98,
-          "roas": 47.35
-        },
-        {
-          "nome": "TVA0910 | tonico — Cópia",
-          "gasto": 5.77,
-          "vendas": 1,
-          "cac": 5.77,
-          "roas": 26.49
+          "cac": 0.89,
+          "roas": 405.06
         },
         {
           "nome": "TVJ0833 | OSA — Cópia",
-          "gasto": 18.49,
+          "gasto": 5.38,
           "vendas": 1,
-          "cac": 18.49,
-          "roas": 23.5
+          "cac": 5.38,
+          "roas": 80.73
         },
         {
-          "nome": "TVJ1313",
-          "gasto": 17.9,
+          "nome": "TVA0875 | Ferritin12",
+          "gasto": 3.55,
           "vendas": 1,
-          "cac": 17.9,
-          "roas": 17.7
+          "cac": 3.55,
+          "roas": 53.36
+        },
+        {
+          "nome": "TVA0910 | tonico — Cópia",
+          "gasto": 3.55,
+          "vendas": 1,
+          "cac": 3.55,
+          "roas": 43.04
+        },
+        {
+          "nome": "TVA0888 | GlowOil — Cópia",
+          "gasto": 2.4,
+          "vendas": 1,
+          "cac": 2.4,
+          "roas": 26.87
         }
       ],
       "piores_anuncios": [
         {
-          "nome": "TVA1249 | ferrosa",
-          "gasto": 19.87,
+          "nome": "TVJ1062 | Ferrosa",
+          "gasto": 0.5,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1284 | NewLash",
-          "gasto": 40.28,
+          "nome": "TVA0883 | tonico — Cópia",
+          "gasto": 0.01,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVA1309 | tonico",
-          "gasto": 2.38,
+          "nome": "Magnesio 3",
+          "gasto": 0.05,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ0554 | OSA",
-          "gasto": 0.67,
+          "nome": "TVA1289 | tonico",
+          "gasto": 26.07,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ0555 | OSA",
-          "gasto": 36.85,
+          "nome": "TVJ1364 | Tonico",
+          "gasto": 83.09,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -444,570 +444,72 @@
       ]
     },
     "7d": {
-      "de": "2026-11-30",
-      "ate": "2026-12-06",
-      "total": {
-        "gasto": 99217.28,
-        "impr": 1682007.0,
-        "cliques": 29212.0,
-        "pv": 26940.0,
-        "ck": 4391.0,
-        "vendas": 802,
-        "fat": 192300.86,
-        "cpm": 58.99,
-        "ctr": 0.0174,
-        "cpc": 3.4,
-        "cpv": 3.68,
-        "cr": 0.9222,
-        "cpic": 22.6,
-        "vischk": 0.163,
-        "convchk": 0.1826,
-        "convlp": 0.0298,
-        "cac": 123.71,
-        "roas": 1.94,
-        "ticket": 239.78
-      },
-      "ads": {
-        "gasto": 99217.28,
-        "impr": 1682007.0,
-        "cliques": 29212.0,
-        "pv": 26940.0,
-        "ck": 4391.0,
-        "vendas": 802,
-        "fat": 192300.86,
-        "cpm": 58.99,
-        "ctr": 0.0174,
-        "cpc": 3.4,
-        "cpv": 3.68,
-        "cr": 0.9222,
-        "cpic": 22.6,
-        "vischk": 0.163,
-        "convchk": 0.1826,
-        "convlp": 0.0298,
-        "cac": 123.71,
-        "roas": 1.94,
-        "ticket": 239.78
-      },
-      "campanhas": [
-        {
-          "nome": "CPA Cap | Scale",
-          "gasto": 98677.51,
-          "impr": 1677857.0,
-          "cliques": 29078.0,
-          "pv": 26816.0,
-          "ck": 4360.0,
-          "vendas": 799,
-          "fat": 191859.42,
-          "cpm": 58.81,
-          "ctr": 0.0173,
-          "cpc": 3.39,
-          "cpv": 3.68,
-          "cr": 0.9222,
-          "cpic": 22.63,
-          "vischk": 0.1626,
-          "convchk": 0.1833,
-          "convlp": 0.0298,
-          "cac": 123.5,
-          "roas": 1.94,
-          "ticket": 240.12
-        },
-        {
-          "nome": "Protocolo secreto | proibido abrir | vendas",
-          "gasto": 539.77,
-          "impr": 4150.0,
-          "cliques": 134.0,
-          "pv": 124.0,
-          "ck": 31.0,
-          "vendas": 3,
-          "fat": 441.44,
-          "cpm": 130.07,
-          "ctr": 0.0323,
-          "cpc": 4.03,
-          "cpv": 4.35,
-          "cr": 0.9254,
-          "cpic": 17.41,
-          "vischk": 0.25,
-          "convchk": 0.0968,
-          "convlp": 0.0242,
-          "cac": 179.92,
-          "roas": 0.82,
-          "ticket": 147.15
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "TVJ1374 | ferrosa",
-          "gasto": 1.67,
-          "vendas": 1,
-          "cac": 1.67,
-          "roas": 97.13
-        },
-        {
-          "nome": "TVA1114 | Ferritin — Cópia",
-          "gasto": 6.16,
-          "vendas": 1,
-          "cac": 6.16,
-          "roas": 67.88
-        },
-        {
-          "nome": "TVJ1365 | tonico",
-          "gasto": 20.71,
-          "vendas": 1,
-          "cac": 20.71,
-          "roas": 15.65
-        },
-        {
-          "nome": "TVA0094 | Ferritin",
-          "gasto": 23.07,
-          "vendas": 1,
-          "cac": 23.07,
-          "roas": 10.24
-        },
-        {
-          "nome": "STA0127 | NewLash",
-          "gasto": 36.74,
-          "vendas": 1,
-          "cac": 36.74,
-          "roas": 9.14
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "TVJ1371 | Ferrosa — Cópia",
-          "gasto": 0.28,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0127 | NewLash — Cópia",
-          "gasto": 2.97,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0018 | Ferrosa — Cópia",
-          "gasto": 3.11,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1062 | Ferrosa — Cópia",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1359 | ferrosa — Cópia",
-          "gasto": 0.19,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ]
-    },
-    "14d": {
-      "de": "2026-11-23",
-      "ate": "2026-12-06",
-      "total": {
-        "gasto": 233976.82,
-        "impr": 3784538.0,
-        "cliques": 71247.0,
-        "pv": 65738.0,
-        "ck": 10281.0,
-        "vendas": 1908,
-        "fat": 487789.27,
-        "cpm": 61.82,
-        "ctr": 0.0188,
-        "cpc": 3.28,
-        "cpv": 3.56,
-        "cr": 0.9227,
-        "cpic": 22.76,
-        "vischk": 0.1564,
-        "convchk": 0.1856,
-        "convlp": 0.029,
-        "cac": 122.63,
-        "roas": 2.08,
-        "ticket": 255.65
-      },
-      "ads": {
-        "gasto": 233976.82,
-        "impr": 3784538.0,
-        "cliques": 71247.0,
-        "pv": 65738.0,
-        "ck": 10281.0,
-        "vendas": 1908,
-        "fat": 487789.27,
-        "cpm": 61.82,
-        "ctr": 0.0188,
-        "cpc": 3.28,
-        "cpv": 3.56,
-        "cr": 0.9227,
-        "cpic": 22.76,
-        "vischk": 0.1564,
-        "convchk": 0.1856,
-        "convlp": 0.029,
-        "cac": 122.63,
-        "roas": 2.08,
-        "ticket": 255.65
-      },
-      "campanhas": [
-        {
-          "nome": "CPA Cap | Scale",
-          "gasto": 228812.28,
-          "impr": 3728812.0,
-          "cliques": 69730.0,
-          "pv": 64336.0,
-          "ck": 10058.0,
-          "vendas": 1878,
-          "fat": 480959.53,
-          "cpm": 61.36,
-          "ctr": 0.0187,
-          "cpc": 3.28,
-          "cpv": 3.56,
-          "cr": 0.9226,
-          "cpic": 22.75,
-          "vischk": 0.1563,
-          "convchk": 0.1867,
-          "convlp": 0.0292,
-          "cac": 121.84,
-          "roas": 2.1,
-          "ticket": 256.1
-        },
-        {
-          "nome": "Protocolo secreto | proibido abrir | vendas",
-          "gasto": 5164.54,
-          "impr": 55726.0,
-          "cliques": 1517.0,
-          "pv": 1402.0,
-          "ck": 223.0,
-          "vendas": 30,
-          "fat": 6829.74,
-          "cpm": 92.68,
-          "ctr": 0.0272,
-          "cpc": 3.4,
-          "cpv": 3.68,
-          "cr": 0.9242,
-          "cpic": 23.16,
-          "vischk": 0.1591,
-          "convchk": 0.1345,
-          "convlp": 0.0214,
-          "cac": 172.15,
-          "roas": 1.32,
-          "ticket": 227.66
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "TVJ1374 | ferrosa",
-          "gasto": 1.67,
-          "vendas": 1,
-          "cac": 1.67,
-          "roas": 97.13
-        },
-        {
-          "nome": "TVA0939 | ferritin",
-          "gasto": 19.81,
-          "vendas": 2,
-          "cac": 9.91,
-          "roas": 42.35
-        },
-        {
-          "nome": "TVA1114 | Ferritin — Cópia",
-          "gasto": 13.9,
-          "vendas": 1,
-          "cac": 13.9,
-          "roas": 30.07
-        },
-        {
-          "nome": "TVA1182 — Cópia",
-          "gasto": 6.56,
-          "vendas": 1,
-          "cac": 6.56,
-          "roas": 28.16
-        },
-        {
-          "nome": "TVA1294 | Newlash",
-          "gasto": 31.46,
-          "vendas": 1,
-          "cac": 31.46,
-          "roas": 22.17
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "TVJ1371 | Ferrosa — Cópia",
-          "gasto": 0.28,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0127 | NewLash — Cópia",
-          "gasto": 2.97,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0018 | Ferrosa — Cópia",
-          "gasto": 3.11,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1062 | Ferrosa — Cópia",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1359 | ferrosa — Cópia",
-          "gasto": 0.19,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ]
-    },
-    "30d": {
-      "de": "2026-11-07",
-      "ate": "2026-12-06",
-      "total": {
-        "gasto": 458475.28,
-        "impr": 8082596.0,
-        "cliques": 150163.0,
-        "pv": 137972.0,
-        "ck": 20012.0,
-        "vendas": 3701,
-        "fat": 970839.14,
-        "cpm": 56.72,
-        "ctr": 0.0186,
-        "cpc": 3.05,
-        "cpv": 3.32,
-        "cr": 0.9188,
-        "cpic": 22.91,
-        "vischk": 0.145,
-        "convchk": 0.1849,
-        "convlp": 0.0268,
-        "cac": 123.88,
-        "roas": 2.12,
-        "ticket": 262.32
-      },
-      "ads": {
-        "gasto": 458475.28,
-        "impr": 8082596.0,
-        "cliques": 150163.0,
-        "pv": 137972.0,
-        "ck": 20012.0,
-        "vendas": 3701,
-        "fat": 970839.14,
-        "cpm": 56.72,
-        "ctr": 0.0186,
-        "cpc": 3.05,
-        "cpv": 3.32,
-        "cr": 0.9188,
-        "cpic": 22.91,
-        "vischk": 0.145,
-        "convchk": 0.1849,
-        "convlp": 0.0268,
-        "cac": 123.88,
-        "roas": 2.12,
-        "ticket": 262.32
-      },
-      "campanhas": [
-        {
-          "nome": "CPA Cap | Scale",
-          "gasto": 453310.74,
-          "impr": 8026870.0,
-          "cliques": 148646.0,
-          "pv": 136570.0,
-          "ck": 19789.0,
-          "vendas": 3671,
-          "fat": 964009.4,
-          "cpm": 56.47,
-          "ctr": 0.0185,
-          "cpc": 3.05,
-          "cpv": 3.32,
-          "cr": 0.9188,
-          "cpic": 22.91,
-          "vischk": 0.1449,
-          "convchk": 0.1855,
-          "convlp": 0.0269,
-          "cac": 123.48,
-          "roas": 2.13,
-          "ticket": 262.6
-        },
-        {
-          "nome": "Protocolo secreto | proibido abrir | vendas",
-          "gasto": 5164.54,
-          "impr": 55726.0,
-          "cliques": 1517.0,
-          "pv": 1402.0,
-          "ck": 223.0,
-          "vendas": 30,
-          "fat": 6829.74,
-          "cpm": 92.68,
-          "ctr": 0.0272,
-          "cpc": 3.4,
-          "cpv": 3.68,
-          "cr": 0.9242,
-          "cpic": 23.16,
-          "vischk": 0.1591,
-          "convchk": 0.1345,
-          "convlp": 0.0214,
-          "cac": 172.15,
-          "roas": 1.32,
-          "ticket": 227.66
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "TVJ1374 | ferrosa",
-          "gasto": 1.67,
-          "vendas": 1,
-          "cac": 1.67,
-          "roas": 97.13
-        },
-        {
-          "nome": "TVA0939 | ferritin",
-          "gasto": 19.81,
-          "vendas": 2,
-          "cac": 9.91,
-          "roas": 42.35
-        },
-        {
-          "nome": "TVA1199",
-          "gasto": 26.39,
-          "vendas": 2,
-          "cac": 13.2,
-          "roas": 41.67
-        },
-        {
-          "nome": "TVA1294 | Newlash",
-          "gasto": 31.46,
-          "vendas": 1,
-          "cac": 31.46,
-          "roas": 22.17
-        },
-        {
-          "nome": "TVA1114 | Ferritin — Cópia",
-          "gasto": 21.35,
-          "vendas": 1,
-          "cac": 21.35,
-          "roas": 19.57
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "TVJ1371 | Ferrosa — Cópia",
-          "gasto": 0.28,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0127 | NewLash — Cópia",
-          "gasto": 2.97,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "STA0018 | Ferrosa — Cópia",
-          "gasto": 3.11,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1062 | Ferrosa — Cópia",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1359 | ferrosa — Cópia",
-          "gasto": 0.19,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ]
-    },
-    "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-06",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 79111.47,
-        "impr": 1348912.0,
-        "cliques": 23549.0,
-        "pv": 21660.0,
-        "ck": 3544.0,
-        "vendas": 655,
-        "fat": 154933.4,
-        "cpm": 58.65,
-        "ctr": 0.0175,
-        "cpc": 3.36,
-        "cpv": 3.65,
-        "cr": 0.9198,
-        "cpic": 22.32,
-        "vischk": 0.1636,
-        "convchk": 0.1848,
-        "convlp": 0.0302,
-        "cac": 120.78,
+        "gasto": 92918.66,
+        "impr": 1566841.0,
+        "cliques": 28231.0,
+        "pv": 26034.0,
+        "ck": 4292.0,
+        "vendas": 766,
+        "fat": 182021.09,
+        "cpm": 59.3,
+        "ctr": 0.018,
+        "cpc": 3.29,
+        "cpv": 3.57,
+        "cr": 0.9222,
+        "cpic": 21.65,
+        "vischk": 0.1649,
+        "convchk": 0.1785,
+        "convlp": 0.0294,
+        "cac": 121.3,
         "roas": 1.96,
-        "ticket": 236.54
+        "ticket": 237.63
       },
       "ads": {
-        "gasto": 79111.47,
-        "impr": 1348912.0,
-        "cliques": 23549.0,
-        "pv": 21660.0,
-        "ck": 3544.0,
-        "vendas": 655,
-        "fat": 154933.4,
-        "cpm": 58.65,
-        "ctr": 0.0175,
-        "cpc": 3.36,
-        "cpv": 3.65,
-        "cr": 0.9198,
-        "cpic": 22.32,
-        "vischk": 0.1636,
-        "convchk": 0.1848,
-        "convlp": 0.0302,
-        "cac": 120.78,
+        "gasto": 92918.66,
+        "impr": 1566841.0,
+        "cliques": 28231.0,
+        "pv": 26034.0,
+        "ck": 4292.0,
+        "vendas": 766,
+        "fat": 182021.09,
+        "cpm": 59.3,
+        "ctr": 0.018,
+        "cpc": 3.29,
+        "cpv": 3.57,
+        "cr": 0.9222,
+        "cpic": 21.65,
+        "vischk": 0.1649,
+        "convchk": 0.1785,
+        "convlp": 0.0294,
+        "cac": 121.3,
         "roas": 1.96,
-        "ticket": 236.54
+        "ticket": 237.63
       },
       "campanhas": [
         {
           "nome": "CPA Cap | Scale",
-          "gasto": 79049.18,
-          "impr": 1348325.0,
-          "cliques": 23538.0,
-          "pv": 21649.0,
-          "ck": 3542.0,
-          "vendas": 655,
-          "fat": 154933.4,
-          "cpm": 58.63,
-          "ctr": 0.0175,
-          "cpc": 3.36,
-          "cpv": 3.65,
-          "cr": 0.9197,
-          "cpic": 22.32,
-          "vischk": 0.1636,
-          "convchk": 0.1849,
-          "convlp": 0.0303,
-          "cac": 120.69,
+          "gasto": 92856.38,
+          "impr": 1566254.0,
+          "cliques": 28220.0,
+          "pv": 26023.0,
+          "ck": 4290.0,
+          "vendas": 766,
+          "fat": 182021.09,
+          "cpm": 59.29,
+          "ctr": 0.018,
+          "cpc": 3.29,
+          "cpv": 3.57,
+          "cr": 0.9221,
+          "cpic": 21.64,
+          "vischk": 0.1649,
+          "convchk": 0.1786,
+          "convlp": 0.0294,
+          "cac": 121.22,
           "roas": 1.96,
-          "ticket": 236.54
+          "ticket": 237.63
         },
         {
           "nome": "Protocolo secreto | proibido abrir | vendas",
@@ -1035,31 +537,31 @@
       "top_anuncios": [
         {
           "nome": "TVA1114 | Ferritin — Cópia",
-          "gasto": 3.85,
+          "gasto": 3.87,
           "vendas": 1,
-          "cac": 3.85,
-          "roas": 108.64
+          "cac": 3.87,
+          "roas": 108.0
         },
         {
           "nome": "TVJ1374 | ferrosa",
-          "gasto": 1.67,
+          "gasto": 1.71,
           "vendas": 1,
-          "cac": 1.67,
-          "roas": 97.13
+          "cac": 1.71,
+          "roas": 95.19
         },
         {
-          "nome": "TVJ1365 | tonico",
-          "gasto": 12.34,
+          "nome": "TVA0875 | Ferritin12",
+          "gasto": 4.55,
           "vendas": 1,
-          "cac": 12.34,
-          "roas": 26.28
+          "cac": 4.55,
+          "roas": 41.62
         },
         {
           "nome": "TVA0094 | Ferritin",
-          "gasto": 17.22,
+          "gasto": 17.96,
           "vendas": 1,
-          "cac": 17.22,
-          "roas": 13.72
+          "cac": 17.96,
+          "roas": 13.15
         },
         {
           "nome": "TVJ0833 | OSA — Cópia",
@@ -1070,6 +572,359 @@
         }
       ],
       "piores_anuncios": [
+        {
+          "nome": "TVA0888 | GlowOil",
+          "gasto": 3.07,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA0910 | tonico",
+          "gasto": 1.97,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA1010 | AI",
+          "gasto": 28.16,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA0880 | tonico",
+          "gasto": 41.32,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "STA0042 | Ferritin",
+          "gasto": 94.12,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        }
+      ]
+    },
+    "14d": {
+      "de": "2026-11-24",
+      "ate": "2026-12-07",
+      "total": {
+        "gasto": 229050.82,
+        "impr": 3679769.0,
+        "cliques": 68513.0,
+        "pv": 63164.0,
+        "ck": 10151.0,
+        "vendas": 1841,
+        "fat": 468416.72,
+        "cpm": 62.25,
+        "ctr": 0.0186,
+        "cpc": 3.34,
+        "cpv": 3.63,
+        "cr": 0.9219,
+        "cpic": 22.56,
+        "vischk": 0.1607,
+        "convchk": 0.1814,
+        "convlp": 0.0291,
+        "cac": 124.42,
+        "roas": 2.05,
+        "ticket": 254.44
+      },
+      "ads": {
+        "gasto": 229050.82,
+        "impr": 3679769.0,
+        "cliques": 68513.0,
+        "pv": 63164.0,
+        "ck": 10151.0,
+        "vendas": 1841,
+        "fat": 468416.72,
+        "cpm": 62.25,
+        "ctr": 0.0186,
+        "cpc": 3.34,
+        "cpv": 3.63,
+        "cr": 0.9219,
+        "cpic": 22.56,
+        "vischk": 0.1607,
+        "convchk": 0.1814,
+        "convlp": 0.0291,
+        "cac": 124.42,
+        "roas": 2.05,
+        "ticket": 254.44
+      },
+      "campanhas": [
+        {
+          "nome": "CPA Cap | Scale",
+          "gasto": 223886.28,
+          "impr": 3624043.0,
+          "cliques": 66996.0,
+          "pv": 61762.0,
+          "ck": 9928.0,
+          "vendas": 1811,
+          "fat": 461586.98,
+          "cpm": 61.78,
+          "ctr": 0.0185,
+          "cpc": 3.34,
+          "cpv": 3.62,
+          "cr": 0.9219,
+          "cpic": 22.55,
+          "vischk": 0.1607,
+          "convchk": 0.1824,
+          "convlp": 0.0293,
+          "cac": 123.63,
+          "roas": 2.06,
+          "ticket": 254.88
+        },
+        {
+          "nome": "Protocolo secreto | proibido abrir | vendas",
+          "gasto": 5164.54,
+          "impr": 55726.0,
+          "cliques": 1517.0,
+          "pv": 1402.0,
+          "ck": 223.0,
+          "vendas": 30,
+          "fat": 6829.74,
+          "cpm": 92.68,
+          "ctr": 0.0272,
+          "cpc": 3.4,
+          "cpv": 3.68,
+          "cr": 0.9242,
+          "cpic": 23.16,
+          "vischk": 0.1591,
+          "convchk": 0.1345,
+          "convlp": 0.0214,
+          "cac": 172.15,
+          "roas": 1.32,
+          "ticket": 227.66
+        }
+      ],
+      "top_anuncios": [
+        {
+          "nome": "TVJ1374 | ferrosa",
+          "gasto": 1.71,
+          "vendas": 1,
+          "cac": 1.71,
+          "roas": 95.19
+        },
+        {
+          "nome": "TVA0939 | ferritin",
+          "gasto": 19.81,
+          "vendas": 2,
+          "cac": 9.91,
+          "roas": 42.35
+        },
+        {
+          "nome": "TVA1114 | Ferritin — Cópia",
+          "gasto": 11.79,
+          "vendas": 1,
+          "cac": 11.79,
+          "roas": 35.45
+        },
+        {
+          "nome": "TVA1182 — Cópia",
+          "gasto": 6.56,
+          "vendas": 1,
+          "cac": 6.56,
+          "roas": 28.16
+        },
+        {
+          "nome": "TVA1294 | Newlash",
+          "gasto": 31.46,
+          "vendas": 1,
+          "cac": 31.46,
+          "roas": 22.17
+        }
+      ],
+      "piores_anuncios": [
+        {
+          "nome": "TVA0888 | GlowOil",
+          "gasto": 3.07,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA1010 | AI",
+          "gasto": 28.16,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA0880 | tonico",
+          "gasto": 41.32,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "STA0042 | Ferritin",
+          "gasto": 94.12,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVJ1371 | Ferrosa — Cópia",
+          "gasto": 0.28,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        }
+      ]
+    },
+    "30d": {
+      "de": "2026-11-08",
+      "ate": "2026-12-07",
+      "total": {
+        "gasto": 457511.51,
+        "impr": 8013448.0,
+        "cliques": 150077.0,
+        "pv": 138009.0,
+        "ck": 20206.0,
+        "vendas": 3697,
+        "fat": 963984.96,
+        "cpm": 57.09,
+        "ctr": 0.0187,
+        "cpc": 3.05,
+        "cpv": 3.32,
+        "cr": 0.9196,
+        "cpic": 22.64,
+        "vischk": 0.1464,
+        "convchk": 0.183,
+        "convlp": 0.0268,
+        "cac": 123.75,
+        "roas": 2.11,
+        "ticket": 260.75
+      },
+      "ads": {
+        "gasto": 457511.51,
+        "impr": 8013448.0,
+        "cliques": 150077.0,
+        "pv": 138009.0,
+        "ck": 20206.0,
+        "vendas": 3697,
+        "fat": 963984.96,
+        "cpm": 57.09,
+        "ctr": 0.0187,
+        "cpc": 3.05,
+        "cpv": 3.32,
+        "cr": 0.9196,
+        "cpic": 22.64,
+        "vischk": 0.1464,
+        "convchk": 0.183,
+        "convlp": 0.0268,
+        "cac": 123.75,
+        "roas": 2.11,
+        "ticket": 260.75
+      },
+      "campanhas": [
+        {
+          "nome": "CPA Cap | Scale",
+          "gasto": 452346.97,
+          "impr": 7957722.0,
+          "cliques": 148560.0,
+          "pv": 136607.0,
+          "ck": 19983.0,
+          "vendas": 3667,
+          "fat": 957155.22,
+          "cpm": 56.84,
+          "ctr": 0.0187,
+          "cpc": 3.04,
+          "cpv": 3.31,
+          "cr": 0.9195,
+          "cpic": 22.64,
+          "vischk": 0.1463,
+          "convchk": 0.1835,
+          "convlp": 0.0268,
+          "cac": 123.36,
+          "roas": 2.12,
+          "ticket": 261.02
+        },
+        {
+          "nome": "Protocolo secreto | proibido abrir | vendas",
+          "gasto": 5164.54,
+          "impr": 55726.0,
+          "cliques": 1517.0,
+          "pv": 1402.0,
+          "ck": 223.0,
+          "vendas": 30,
+          "fat": 6829.74,
+          "cpm": 92.68,
+          "ctr": 0.0272,
+          "cpc": 3.4,
+          "cpv": 3.68,
+          "cr": 0.9242,
+          "cpic": 23.16,
+          "vischk": 0.1591,
+          "convchk": 0.1345,
+          "convlp": 0.0214,
+          "cac": 172.15,
+          "roas": 1.32,
+          "ticket": 227.66
+        }
+      ],
+      "top_anuncios": [
+        {
+          "nome": "TVJ1374 | ferrosa",
+          "gasto": 1.71,
+          "vendas": 1,
+          "cac": 1.71,
+          "roas": 95.19
+        },
+        {
+          "nome": "TVA0939 | ferritin",
+          "gasto": 19.81,
+          "vendas": 2,
+          "cac": 9.91,
+          "roas": 42.35
+        },
+        {
+          "nome": "TVA1199",
+          "gasto": 26.39,
+          "vendas": 2,
+          "cac": 13.2,
+          "roas": 41.67
+        },
+        {
+          "nome": "TVA1294 | Newlash",
+          "gasto": 31.46,
+          "vendas": 1,
+          "cac": 31.46,
+          "roas": 22.17
+        },
+        {
+          "nome": "TVA1114 | Ferritin — Cópia",
+          "gasto": 20.39,
+          "vendas": 1,
+          "cac": 20.39,
+          "roas": 20.49
+        }
+      ],
+      "piores_anuncios": [
+        {
+          "nome": "TVA0888 | GlowOil",
+          "gasto": 3.07,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA1010 | AI",
+          "gasto": 28.16,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "STA0042 | Ferritin",
+          "gasto": 94.12,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
         {
           "nome": "TVJ1371 | Ferrosa — Cópia",
           "gasto": 0.28,
@@ -1083,24 +938,169 @@
           "vendas": 0,
           "cac": null,
           "roas": 0.0
+        }
+      ]
+    },
+    "mes": {
+      "de": "2026-12-01",
+      "ate": "2026-12-07",
+      "total": {
+        "gasto": 92918.66,
+        "impr": 1566841.0,
+        "cliques": 28231.0,
+        "pv": 26034.0,
+        "ck": 4292.0,
+        "vendas": 766,
+        "fat": 182021.09,
+        "cpm": 59.3,
+        "ctr": 0.018,
+        "cpc": 3.29,
+        "cpv": 3.57,
+        "cr": 0.9222,
+        "cpic": 21.65,
+        "vischk": 0.1649,
+        "convchk": 0.1785,
+        "convlp": 0.0294,
+        "cac": 121.3,
+        "roas": 1.96,
+        "ticket": 237.63
+      },
+      "ads": {
+        "gasto": 92918.66,
+        "impr": 1566841.0,
+        "cliques": 28231.0,
+        "pv": 26034.0,
+        "ck": 4292.0,
+        "vendas": 766,
+        "fat": 182021.09,
+        "cpm": 59.3,
+        "ctr": 0.018,
+        "cpc": 3.29,
+        "cpv": 3.57,
+        "cr": 0.9222,
+        "cpic": 21.65,
+        "vischk": 0.1649,
+        "convchk": 0.1785,
+        "convlp": 0.0294,
+        "cac": 121.3,
+        "roas": 1.96,
+        "ticket": 237.63
+      },
+      "campanhas": [
+        {
+          "nome": "CPA Cap | Scale",
+          "gasto": 92856.38,
+          "impr": 1566254.0,
+          "cliques": 28220.0,
+          "pv": 26023.0,
+          "ck": 4290.0,
+          "vendas": 766,
+          "fat": 182021.09,
+          "cpm": 59.29,
+          "ctr": 0.018,
+          "cpc": 3.29,
+          "cpv": 3.57,
+          "cr": 0.9221,
+          "cpic": 21.64,
+          "vischk": 0.1649,
+          "convchk": 0.1786,
+          "convlp": 0.0294,
+          "cac": 121.22,
+          "roas": 1.96,
+          "ticket": 237.63
         },
         {
-          "nome": "STA0018 | Ferrosa — Cópia",
-          "gasto": 3.11,
+          "nome": "Protocolo secreto | proibido abrir | vendas",
+          "gasto": 62.29,
+          "impr": 587.0,
+          "cliques": 11.0,
+          "pv": 11.0,
+          "ck": 2.0,
+          "vendas": 0,
+          "fat": 0.0,
+          "cpm": 106.11,
+          "ctr": 0.0187,
+          "cpc": 5.66,
+          "cpv": 5.66,
+          "cr": 1.0,
+          "cpic": 31.14,
+          "vischk": 0.1818,
+          "convchk": 0.0,
+          "convlp": 0.0,
+          "cac": null,
+          "roas": 0.0,
+          "ticket": null
+        }
+      ],
+      "top_anuncios": [
+        {
+          "nome": "TVA1114 | Ferritin — Cópia",
+          "gasto": 3.87,
+          "vendas": 1,
+          "cac": 3.87,
+          "roas": 108.0
+        },
+        {
+          "nome": "TVJ1374 | ferrosa",
+          "gasto": 1.71,
+          "vendas": 1,
+          "cac": 1.71,
+          "roas": 95.19
+        },
+        {
+          "nome": "TVA0875 | Ferritin12",
+          "gasto": 4.55,
+          "vendas": 1,
+          "cac": 4.55,
+          "roas": 41.62
+        },
+        {
+          "nome": "TVA0094 | Ferritin",
+          "gasto": 17.96,
+          "vendas": 1,
+          "cac": 17.96,
+          "roas": 13.15
+        },
+        {
+          "nome": "TVJ0833 | OSA — Cópia",
+          "gasto": 33.79,
+          "vendas": 1,
+          "cac": 33.79,
+          "roas": 12.86
+        }
+      ],
+      "piores_anuncios": [
+        {
+          "nome": "TVA0888 | GlowOil",
+          "gasto": 3.07,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ1062 | Ferrosa — Cópia",
-          "gasto": 0.01,
+          "nome": "TVA0910 | tonico",
+          "gasto": 1.97,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
-          "nome": "TVJ1359 | ferrosa — Cópia",
-          "gasto": 0.19,
+          "nome": "TVA1010 | AI",
+          "gasto": 28.16,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "TVA0880 | tonico",
+          "gasto": 41.32,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "STA0042 | Ferritin",
+          "gasto": 94.12,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1115,42 +1115,42 @@
         "impr": 8352049.0,
         "cliques": 150476.0,
         "pv": 137836.0,
-        "ck": 19078.0,
-        "vendas": 3543,
-        "fat": 959888.78,
+        "ck": 19034.0,
+        "vendas": 3535,
+        "fat": 957773.61,
         "cpm": 53.38,
         "ctr": 0.018,
         "cpc": 2.96,
         "cpv": 3.23,
         "cr": 0.916,
-        "cpic": 23.37,
-        "vischk": 0.1384,
+        "cpic": 23.42,
+        "vischk": 0.1381,
         "convchk": 0.1857,
-        "convlp": 0.0257,
-        "cac": 125.83,
+        "convlp": 0.0256,
+        "cac": 126.11,
         "roas": 2.15,
-        "ticket": 270.93
+        "ticket": 270.94
       },
       "ads": {
         "gasto": 445801.0,
         "impr": 8352049.0,
         "cliques": 150476.0,
         "pv": 137836.0,
-        "ck": 19078.0,
-        "vendas": 3543,
-        "fat": 959888.78,
+        "ck": 19034.0,
+        "vendas": 3535,
+        "fat": 957773.61,
         "cpm": 53.38,
         "ctr": 0.018,
         "cpc": 2.96,
         "cpv": 3.23,
         "cr": 0.916,
-        "cpic": 23.37,
-        "vischk": 0.1384,
+        "cpic": 23.42,
+        "vischk": 0.1381,
         "convchk": 0.1857,
-        "convlp": 0.0257,
-        "cac": 125.83,
+        "convlp": 0.0256,
+        "cac": 126.11,
         "roas": 2.15,
-        "ticket": 270.93
+        "ticket": 270.94
       },
       "campanhas": [
         {
@@ -1159,21 +1159,21 @@
           "impr": 8275227.0,
           "cliques": 148570.0,
           "pv": 136076.0,
-          "ck": 18790.0,
-          "vendas": 3501,
-          "fat": 949989.48,
+          "ck": 18746.0,
+          "vendas": 3493,
+          "fat": 947874.31,
           "cpm": 53.12,
           "ctr": 0.018,
           "cpc": 2.96,
           "cpv": 3.23,
           "cr": 0.9159,
-          "cpic": 23.39,
-          "vischk": 0.1381,
+          "cpic": 23.45,
+          "vischk": 0.1378,
           "convchk": 0.1863,
           "convlp": 0.0257,
-          "cac": 125.55,
+          "cac": 125.84,
           "roas": 2.16,
-          "ticket": 271.35
+          "ticket": 271.36
         },
         {
           "nome": "Protocolo secreto | proibido abrir | vendas",
@@ -1319,71 +1319,71 @@
     },
     "todo": {
       "de": "2026-09-01",
-      "ate": "2026-12-06",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 923430.52,
-        "impr": 19083870.0,
-        "cliques": 327103.0,
-        "pv": 293960.0,
-        "ck": 40453.0,
-        "vendas": 7491,
-        "fat": 2096587.67,
-        "cpm": 48.39,
-        "ctr": 0.0171,
+        "gasto": 937237.72,
+        "impr": 19301799.0,
+        "cliques": 331785.0,
+        "pv": 298334.0,
+        "ck": 41157.0,
+        "vendas": 7594,
+        "fat": 2121560.19,
+        "cpm": 48.56,
+        "ctr": 0.0172,
         "cpc": 2.82,
         "cpv": 3.14,
-        "cr": 0.8987,
-        "cpic": 22.83,
-        "vischk": 0.1376,
-        "convchk": 0.1852,
+        "cr": 0.8992,
+        "cpic": 22.77,
+        "vischk": 0.138,
+        "convchk": 0.1845,
         "convlp": 0.0255,
-        "cac": 123.27,
-        "roas": 2.27,
-        "ticket": 279.88
+        "cac": 123.42,
+        "roas": 2.26,
+        "ticket": 279.37
       },
       "ads": {
-        "gasto": 923430.52,
-        "impr": 19083870.0,
-        "cliques": 327103.0,
-        "pv": 293960.0,
-        "ck": 40453.0,
-        "vendas": 7491,
-        "fat": 2096587.67,
-        "cpm": 48.39,
-        "ctr": 0.0171,
+        "gasto": 937237.72,
+        "impr": 19301799.0,
+        "cliques": 331785.0,
+        "pv": 298334.0,
+        "ck": 41157.0,
+        "vendas": 7594,
+        "fat": 2121560.19,
+        "cpm": 48.56,
+        "ctr": 0.0172,
         "cpc": 2.82,
         "cpv": 3.14,
-        "cr": 0.8987,
-        "cpic": 22.83,
-        "vischk": 0.1376,
-        "convchk": 0.1852,
+        "cr": 0.8992,
+        "cpic": 22.77,
+        "vischk": 0.138,
+        "convchk": 0.1845,
         "convlp": 0.0255,
-        "cac": 123.27,
-        "roas": 2.27,
-        "ticket": 279.88
+        "cac": 123.42,
+        "roas": 2.26,
+        "ticket": 279.37
       },
       "campanhas": [
         {
           "nome": "CPA Cap | Scale",
-          "gasto": 624627.12,
-          "impr": 12023619.0,
-          "cliques": 215938.0,
-          "pv": 198053.0,
-          "ck": 27152.0,
-          "vendas": 4979,
-          "fat": 1330957.74,
-          "cpm": 51.95,
+          "gasto": 638434.32,
+          "impr": 12241548.0,
+          "cliques": 220620.0,
+          "pv": 202427.0,
+          "ck": 27856.0,
+          "vendas": 5082,
+          "fat": 1355930.26,
+          "cpm": 52.15,
           "ctr": 0.018,
           "cpc": 2.89,
           "cpv": 3.15,
-          "cr": 0.9172,
-          "cpic": 23.0,
-          "vischk": 0.1371,
-          "convchk": 0.1834,
+          "cr": 0.9175,
+          "cpic": 22.92,
+          "vischk": 0.1376,
+          "convchk": 0.1824,
           "convlp": 0.0251,
-          "cac": 125.45,
-          "roas": 2.13,
-          "ticket": 267.31
+          "cac": 125.63,
+          "roas": 2.12,
+          "ticket": 266.81
         },
         {
           "nome": "Pre-escala",
@@ -2239,10 +2239,10 @@
         },
         {
           "nome": "TVJ1374 | ferrosa",
-          "gasto": 1.67,
+          "gasto": 1.71,
           "vendas": 1,
-          "cac": 1.67,
-          "roas": 97.13
+          "cac": 1.71,
+          "roas": 95.19
         },
         {
           "nome": "TVA0900 | Tonico — Cópia",
@@ -2261,6 +2261,20 @@
       ],
       "piores_anuncios": [
         {
+          "nome": "TVA1010 | AI",
+          "gasto": 28.16,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "STA0042 | Ferritin",
+          "gasto": 94.12,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
           "nome": "TVJ1371 | Ferrosa — Cópia",
           "gasto": 0.28,
           "vendas": 0,
@@ -2277,20 +2291,6 @@
         {
           "nome": "STA0018 | Ferrosa — Cópia",
           "gasto": 3.11,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1062 | Ferrosa — Cópia",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "TVJ1359 | ferrosa — Cópia",
-          "gasto": 0.19,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
